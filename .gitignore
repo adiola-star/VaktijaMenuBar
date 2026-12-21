@@ -1,0 +1,4 @@
+build/
+*.bak
+.DS_Store
+run_qa_tests.swift
